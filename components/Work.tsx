@@ -10,7 +10,11 @@ export default function Work() {
           <ScrambleText>{workLabel}</ScrambleText>
         </p>
 
-        {projects.map((project) => (
+        {projects.map((project) => {
+          // Prefer the live deployment as the primary link; fall back to the
+          // repo. A second "source" link only appears when both exist.
+          const primary = project.demo ?? project.repo
+          return (
           <article
             key={project.index}
             data-reveal
@@ -19,13 +23,23 @@ export default function Work() {
             <div className={styles.index}>{project.index}</div>
             <div>
               <h3 className={styles.name}>
-                {project.repo ? (
-                  <a href={project.repo} target="_blank" rel="noreferrer">
+                {primary ? (
+                  <a href={primary} target="_blank" rel="noreferrer">
                     {project.name}
                   </a>
                 ) : (
                   project.name
                 )}
+                {project.demo && project.repo ? (
+                  <a
+                    className={styles.source}
+                    href={project.repo}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    source
+                  </a>
+                ) : null}
               </h3>
               <p className={styles.description}>{project.description}</p>
             </div>
@@ -35,7 +49,8 @@ export default function Work() {
               ))}
             </div>
           </article>
-        ))}
+          )
+        })}
       </div>
     </section>
   )

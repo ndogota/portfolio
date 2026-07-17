@@ -63,6 +63,26 @@
   content: none;
 }
 
+.source {
+  margin-left: 12px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--dim);
+  transition: color 0.2s;
+}
+
+.source::before {
+  content: '[';
+}
+
+.source::after {
+  content: ']';
+}
+
+.source:hover {
+  color: var(--green);
+}
+
 .description {
   color: var(--dim);
   font-size: 13.5px;

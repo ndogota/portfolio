@@ -167,6 +167,8 @@ export interface Project {
   name: string
   description: string
   tags: string[]
+  /** Live deployment, when there is one. Used as the primary link. */
+  demo?: string
   repo?: string
   /** Reserved placeholder slot rendered in a muted "soon" style. */
   classified?: boolean
@@ -177,6 +179,15 @@ export const workLabel = 'selected work'
 export const projects: Project[] = [
   {
     index: '01',
+    name: 'pod_forensics',
+    description:
+      'An agent diagnoses real captured Kubernetes failures using read-only tools, scored on two independent axes (observable symptom and root cause) across three models and five scenarios. Built on a capture-and-replay seam: fixtures are recorded from real kind clusters, so evals are reproducible and the dashboard hosts statically with no cluster or API key. The harness reports Wilson confidence intervals over N runs and localizes the one case where model scale changes the result.',
+    demo: 'https://pod-forensics.vercel.app',
+    repo: 'https://github.com/ndogota/pod_forensics',
+    tags: ['TypeScript', 'Kubernetes', 'LLM agents', 'eval harness', 'Next.js'],
+  },
+  {
+    index: '02',
     name: 'little_ansible',
     description:
       'Ansible-style configuration management tool in Python, over SSH: copy, template, service, sysctl, and apt modules with a dry-run mode.',
@@ -184,7 +195,7 @@ export const projects: Project[] = [
     tags: ['Python', 'SSH', 'infra'],
   },
   {
-    index: '02',
+    index: '03',
     name: 'kubernetes_cluster_k3s',
     description:
       'Lightweight k3s cluster on cloud VMs running WordPress/MariaDB and Hugo, with Traefik ingress and HashiCorp Vault secret injection.',
@@ -192,7 +203,7 @@ export const projects: Project[] = [
     tags: ['k3s', 'Vault', 'Traefik'],
   },
   {
-    index: '03',
+    index: '04',
     name: 'chroot_manager',
     description:
       'Minimal container runtime in Python using chroot and bind mounts, driven by a YAML spec.',
@@ -200,7 +211,7 @@ export const projects: Project[] = [
     tags: ['Python', 'containers', 'systems'],
   },
   {
-    index: '04',
+    index: '05',
     name: 'abstract_vm',
     description:
       'Stack-machine bytecode interpreter in C: reads and executes an .avm program on a linked-list stack.',
@@ -208,7 +219,7 @@ export const projects: Project[] = [
     tags: ['C', 'VM', 'systems'],
   },
   {
-    index: '05',
+    index: '06',
     name: 'kubernetes_cluster_k8s',
     description:
       'Multi-node kubeadm Kubernetes cluster running a 3-tier app (React, Node API, MongoDB), with a private registry, ingress, and RBAC.',
@@ -216,20 +227,12 @@ export const projects: Project[] = [
     tags: ['kubeadm', 'k8s', 'RBAC'],
   },
   {
-    index: '06',
+    index: '07',
     name: 'pong_js',
     description:
       'Pong in vanilla JavaScript on HTML canvas: fixed-timestep loop, single-player AI, and local two-player. Playable in the browser.',
     repo: 'https://github.com/ndogota/pong_js',
     tags: ['JavaScript', 'canvas', 'game'],
-  },
-  {
-    index: '07',
-    name: 'flagship // classified',
-    description:
-      'The one build that proves the whole thesis. Recovery in progress.',
-    tags: ['soon'],
-    classified: true,
   },
 ]
 
