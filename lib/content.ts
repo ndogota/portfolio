@@ -5,7 +5,7 @@ export const cases = [
     number: '01',
     kind: 'Produit · STHO Global',
     title: 'Préparer la programmation des lieux.',
-    text: 'Créneaux, calendriers, budgets : j’ai conçu des fonctions d’IA qui préparent la programmation. L’équipe garde la décision finale.',
+    text: 'Créneaux, calendriers, budgets : j’ai conçu des outils qui utilisent l’IA pour préparer la programmation. L’équipe garde le dernier mot.',
     detail: 'Plateforme, IA et infrastructure en production',
     visual: 'venue',
   },
@@ -37,9 +37,9 @@ export const projects = [
     label: 'Explorer le projet',
   },
   {
-    name: 'little_ansible',
-    summary: 'Un outil de configuration de serveurs en Python, avec exécution par SSH et aperçu des changements avant application.',
-    href: 'https://github.com/ndogota/little_ansible',
+    name: 'IsoEngineTS',
+    summary: 'Une scène isométrique interactive en TypeScript, avec rendu sur canvas, déplacements au clavier et boucle de jeu à cadence fixe.',
+    href: 'https://github.com/ndogota/IsoEngineTS',
     label: 'Voir le code',
   },
 ] as const
@@ -49,7 +49,7 @@ export const experience = [
     period: '2025–2026',
     role: 'Founding Engineer · IA et infrastructure',
     company: 'STHO Global',
-    description: 'Plateforme pour le spectacle vivant, avec des fonctions d’IA pour la programmation, la qualification de prospects et l’analyse de réputation.',
+    description: 'Plateforme pour le spectacle vivant : aide à la programmation, qualification de prospects et analyse de réputation par l’IA.',
   },
   {
     period: '2025',
