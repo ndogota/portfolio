@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396" role="img" aria-labelledby="title desc">
+  <title id="title">Bannière LinkedIn de Nicolae Dogotaru</title>
+  <desc id="desc">Fond noir, rail rouge, accroche en grandes lettres crème, en contour et rouges, cercles fins et signature Produit, IA appliquée, Infrastructure.</desc>
+  <defs>
+    <pattern id="diagonals" width="268" height="396" patternUnits="userSpaceOnUse" patternTransform="skewX(-15)">
+      <path d="M136 0V396" stroke="#b6b0a5" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="1584" height="396"/></clipPath>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="1584" height="396" fill="#10100f"/>
+    <rect width="1584" height="396" fill="url(#diagonals)"/>
+    <rect width="74" height="396" fill="#dc3529"/>
+    <text x="38" y="72" fill="#e9e7e1" font-family="Georgia,serif" font-size="38" text-anchor="middle" letter-spacing="-6">ND</text>
+    <text x="37" y="347" fill="#321915" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="3" transform="rotate(-90 37 347)">PRODUIT · IA · INFRASTRUCTURE</text>
+
+    <circle cx="1430" cy="183" r="181" fill="none" stroke="#625e59" stroke-opacity=".6"/>
+    <circle cx="1430" cy="183" r="94" fill="none" stroke="#dc3529"/>
+    <circle cx="1430" cy="183" r="29" fill="#dc3529"/>
+
+    <text x="394" y="57" fill="#dc3529" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="4">INGÉNIEUR LOGICIEL IA / PARIS</text>
+    <text x="390" y="167" fill="#e9e7e1" font-family="Arial,Helvetica,sans-serif" font-size="83" font-weight="700" letter-spacing="-6">MOINS DE TEMPS PERDU.</text>
+    <text x="390" y="270" fill="none" stroke="#e9e7e1" stroke-width="1.4" paint-order="stroke" font-family="Arial,Helvetica,sans-serif" font-size="83" font-weight="700" letter-spacing="-6">DES CHOIX</text>
+    <text x="840" y="270" fill="#dc3529" font-family="Arial,Helvetica,sans-serif" font-size="83" font-weight="700" letter-spacing="-6">PLUS CLAIRS.</text>
+
+    <path d="M394 344h58" stroke="#dc3529" stroke-width="2"/>
+    <text x="470" y="350" fill="#a29f98" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3.5">PRODUIT · IA APPLIQUÉE · INFRASTRUCTURE</text>
+  </g>
+</svg>

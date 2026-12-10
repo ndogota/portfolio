@@ -22,4 +22,6 @@ Le build produit un site statique dans `out/`. Le fichier `public/CNAME` conserv
 
 - Les textes des réalisations et du parcours sont dans `lib/content.ts`.
 - La page est dans `app/page.tsx` et la feuille de style dans `app/globals.css`.
-- `public/abstract-scene.png` reprend la scène abstraite de la bannière LinkedIn autorisée pour ce site.
+- `app/icon.svg` reprend le monogramme et les couleurs du site pour le favicon.
+- `public/opengraph-image.svg` est la source de l’image de partage, disponible en PNG dans `app/opengraph-image.png`.
+- `public/linkedin-banner.svg` est la source de la bannière LinkedIn, disponible en PNG dans le même dossier.

@@ -1,1 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#103a9e"/><path d="M14 45V19h5l18 17V19h6v26h-5L20 28v17z" fill="#f8eddf"/><circle cx="50" cy="44" r="4" fill="#c73617"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#dc3529"/>
+  <text x="7" y="46" fill="#e9e7e1" font-family="Georgia,serif" font-size="42" letter-spacing="-6">ND</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Nicolae Dogotaru — Ingénieur logiciel IA</title>
+  <desc id="desc">Image de partage du portfolio, avec fond noir, rail rouge, nom en lettres crème et en contour, et cercles fins.</desc>
+  <defs>
+    <pattern id="diagonals" width="268" height="630" patternUnits="userSpaceOnUse" patternTransform="skewX(-15)">
+      <path d="M136 0V630" stroke="#b6b0a5" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="1200" height="630"/></clipPath>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="1200" height="630" fill="#10100f"/>
+    <rect width="1200" height="630" fill="url(#diagonals)"/>
+    <rect width="74" height="630" fill="#dc3529"/>
+    <text x="38" y="74" fill="#e9e7e1" font-family="Georgia,serif" font-size="38" text-anchor="middle" letter-spacing="-6">ND</text>
+    <text x="37" y="555" fill="#321915" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="3" transform="rotate(-90 37 555)">PRODUIT · IA · INFRASTRUCTURE</text>
+
+    <circle cx="1065" cy="211" r="196" fill="none" stroke="#625e59" stroke-opacity=".6"/>
+    <circle cx="1065" cy="211" r="102" fill="none" stroke="#dc3529"/>
+    <circle cx="1065" cy="211" r="31" fill="#dc3529"/>
+
+    <text x="145" y="102" fill="#dc3529" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="4">INGÉNIEUR LOGICIEL IA / PORTFOLIO</text>
+    <text x="135" y="268" fill="#e9e7e1" font-family="Arial,Helvetica,sans-serif" font-size="143" font-weight="700" letter-spacing="-13">NICOLAE</text>
+    <text x="135" y="402" fill="none" stroke="#e9e7e1" stroke-width="1.7" paint-order="stroke" font-family="Arial,Helvetica,sans-serif" font-size="143" font-weight="700" letter-spacing="-13">DOGO</text>
+    <text x="548" y="402" fill="#e9e7e1" font-family="Arial,Helvetica,sans-serif" font-size="143" font-weight="700" letter-spacing="-13">TARU.</text>
+
+    <path d="M145 497h64" stroke="#dc3529" stroke-width="2"/>
+    <text x="228" y="504" fill="#a29f98" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="3">PRODUIT · IA APPLIQUÉE · INFRASTRUCTURE</text>
+    <text x="145" y="582" fill="#625e59" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="2">NICOLAEDOGOTARU.COM</text>
+  </g>
+</svg>

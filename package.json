@@ -2,7 +2,7 @@
   "name": "portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "A terminal-style personal portfolio built with Next.js",
+  "description": "Portfolio de Nicolae Dogotaru, ingénieur logiciel IA",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
